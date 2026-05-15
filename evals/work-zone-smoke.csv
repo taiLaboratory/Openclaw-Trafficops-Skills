@@ -1,0 +1,11 @@
+id,skill,category,prompt,expected_route
+wz-001,work-zone-impact-summary,work-zone,"Summarize work-zone impacts for US-50 EB right two lanes closed 9 PM to 5 AM.",work-zone-impact-summary
+wz-002,lane-closure-coordination-note,work-zone,"Draft a lane closure coordination note for overnight paving on I-8 WB.",lane-closure-coordination-note
+wz-003,work-zone-phasing-brief,work-zone,"Create a phasing brief for a three-stage bridge deck project.",work-zone-phasing-brief
+wz-004,public-communication-work-zone,work-zone,"Draft public communication for a weekend ramp closure due to work-zone activity.",public-communication-work-zone
+wz-005,work-zone-detour-summary,work-zone,"Summarize the detour for a closed ramp during construction.",work-zone-detour-summary
+wz-006,smart-work-zone-alert-brief,work-zone,"Prepare a smart work-zone alert brief for queue warning sensors.",smart-work-zone-alert-brief
+wz-007,work-zone-night-operations-checklist,work-zone,"Create a night operations checklist for a mobile lane closure.",work-zone-night-operations-checklist
+wz-008,work-zone-performance-review,work-zone,"Review work-zone performance from queue length and travel time notes.",work-zone-performance-review
+wz-009,work-zone-impact-summary,work-zone,"Summarize safety and mobility impacts of a shoulder closure near a merge area.",work-zone-impact-summary
+wz-010,lane-closure-coordination-note,work-zone,"Prepare coordination points for lane closure with law enforcement support.",lane-closure-coordination-note

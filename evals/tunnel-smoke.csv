@@ -1,0 +1,11 @@
+id,skill,category,prompt,expected_route
+tunnel-001,tunnel-incident-escalation,tunnel,"Escalate tunnel incident: disabled bus in right lane, smoke not visible, traffic slowing.",tunnel-incident-escalation
+tunnel-002,tunnel-smoke-fire-initial-brief,tunnel,"Prepare initial brief for smoke reported in the eastbound tunnel tube.",tunnel-smoke-fire-initial-brief
+tunnel-003,tunnel-ventilation-status-note,tunnel,"Summarize tunnel ventilation status from fan mode and alarm notes.",tunnel-ventilation-status-note
+tunnel-004,tunnel-lane-closure-plan,tunnel,"Draft a tunnel lane closure plan for overnight maintenance.",tunnel-lane-closure-plan
+tunnel-005,tunnel-evacuation-support-note,tunnel,"Prepare an evacuation support note for pedestrians observed in tunnel.",tunnel-evacuation-support-note
+tunnel-006,tunnel-reopen-check,tunnel,"Create a reopen check after a tunnel crash is cleared.",tunnel-reopen-check
+tunnel-007,tunnel-post-incident-summary,tunnel,"Draft a post-incident tunnel summary from responder notes.",tunnel-post-incident-summary
+tunnel-008,tunnel-incident-escalation,tunnel,"Escalate a tunnel crash with one lane blocked and fire department en route.",tunnel-incident-escalation
+tunnel-009,tunnel-smoke-fire-initial-brief,tunnel,"Create smoke/fire initial brief for vehicle fire near tunnel midpoint.",tunnel-smoke-fire-initial-brief
+tunnel-010,tunnel-ventilation-status-note,tunnel,"Identify missing ventilation information from tunnel operator notes.",tunnel-ventilation-status-note

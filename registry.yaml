@@ -1,0 +1,268 @@
+name: OpenClaw TrafficOps Skills
+slug: openclaw-trafficops-skills
+version: 0.1.0
+description: Curated traffic operations workflow skills for searchable, installable, and extensible skill registries.
+categories:
+  tim:
+    source_basis: FHWA Traffic Incident Management
+  traveler-info-control:
+    source_basis: MUTCD
+  work-zone:
+    source_basis: NOCoE Work Zone Best Practices and FHWA work-zone materials
+  weather:
+    source_basis: FHWA Road Weather Management Program
+  tunnel:
+    source_basis: FHWA Tunnel Library and related NTIS/TOMIE materials
+  common:
+    source_basis: Project skill-engineering conventions
+skills:
+  - name: incident-triage-summary
+    category: tim
+    status: complete
+    path: skills/tim/incident-triage-summary
+    scenario_tags: [incident, triage, summary]
+  - name: incident-severity-classifier
+    category: tim
+    status: complete
+    path: skills/tim/incident-severity-classifier
+    scenario_tags: [incident, severity, escalation]
+  - name: lane-blockage-assessment
+    category: tim
+    status: complete
+    path: skills/tim/lane-blockage-assessment
+    scenario_tags: [incident, lane-blockage, impact]
+  - name: initial-response-checklist
+    category: tim
+    status: complete
+    path: skills/tim/initial-response-checklist
+    scenario_tags: [incident, response, checklist]
+  - name: quick-clearance-checklist
+    category: tim
+    status: planned
+    path: skills/tim/quick-clearance-checklist
+    scenario_tags: [incident, quick-clearance]
+  - name: responder-safety-brief
+    category: tim
+    status: planned
+    path: skills/tim/responder-safety-brief
+    scenario_tags: [responder-safety, incident]
+  - name: resource-escalation-check
+    category: tim
+    status: planned
+    path: skills/tim/resource-escalation-check
+    scenario_tags: [incident, escalation]
+  - name: detour-feasibility-note
+    category: tim
+    status: planned
+    path: skills/tim/detour-feasibility-note
+    scenario_tags: [incident, detour]
+  - name: roadway-reopen-check
+    category: tim
+    status: planned
+    path: skills/tim/roadway-reopen-check
+    scenario_tags: [incident, reopen]
+  - name: secondary-crash-risk-note
+    category: tim
+    status: planned
+    path: skills/tim/secondary-crash-risk-note
+    scenario_tags: [incident, secondary-crash-risk]
+  - name: incident-shift-handoff
+    category: tim
+    status: planned
+    path: skills/tim/incident-shift-handoff
+    scenario_tags: [incident, shift-handoff]
+  - name: post-incident-report-drafter
+    category: tim
+    status: planned
+    path: skills/tim/post-incident-report-drafter
+    scenario_tags: [incident, report]
+  - name: vms-message-drafter
+    category: traveler-info-control
+    status: complete
+    path: skills/traveler-info-control/vms-message-drafter
+    scenario_tags: [traveler-message, vms]
+  - name: traveler-advisory-shortform
+    category: traveler-info-control
+    status: planned
+    path: skills/traveler-info-control/traveler-advisory-shortform
+    scenario_tags: [traveler-message, advisory]
+  - name: traveler-advisory-longform
+    category: traveler-info-control
+    status: planned
+    path: skills/traveler-info-control/traveler-advisory-longform
+    scenario_tags: [traveler-message, advisory]
+  - name: lane-control-status-summary
+    category: traveler-info-control
+    status: complete
+    path: skills/traveler-info-control/lane-control-status-summary
+    scenario_tags: [lane-control, status]
+  - name: shoulder-use-advisory
+    category: traveler-info-control
+    status: planned
+    path: skills/traveler-info-control/shoulder-use-advisory
+    scenario_tags: [shoulder-use, advisory]
+  - name: ramp-closure-notice-drafter
+    category: traveler-info-control
+    status: planned
+    path: skills/traveler-info-control/ramp-closure-notice-drafter
+    scenario_tags: [ramp-closure, traveler-message]
+  - name: signal-retiming-request-brief
+    category: traveler-info-control
+    status: planned
+    path: skills/traveler-info-control/signal-retiming-request-brief
+    scenario_tags: [signal, request-brief]
+  - name: control-room-operator-log-format
+    category: traveler-info-control
+    status: planned
+    path: skills/traveler-info-control/control-room-operator-log-format
+    scenario_tags: [operator-log, control-room]
+  - name: work-zone-impact-summary
+    category: work-zone
+    status: complete
+    path: skills/work-zone/work-zone-impact-summary
+    scenario_tags: [work-zone, impact]
+  - name: lane-closure-coordination-note
+    category: work-zone
+    status: planned
+    path: skills/work-zone/lane-closure-coordination-note
+    scenario_tags: [work-zone, lane-closure]
+  - name: work-zone-phasing-brief
+    category: work-zone
+    status: planned
+    path: skills/work-zone/work-zone-phasing-brief
+    scenario_tags: [work-zone, phasing]
+  - name: public-communication-work-zone
+    category: work-zone
+    status: planned
+    path: skills/work-zone/public-communication-work-zone
+    scenario_tags: [work-zone, public-communication]
+  - name: work-zone-detour-summary
+    category: work-zone
+    status: planned
+    path: skills/work-zone/work-zone-detour-summary
+    scenario_tags: [work-zone, detour]
+  - name: smart-work-zone-alert-brief
+    category: work-zone
+    status: planned
+    path: skills/work-zone/smart-work-zone-alert-brief
+    scenario_tags: [work-zone, alert]
+  - name: work-zone-night-operations-checklist
+    category: work-zone
+    status: planned
+    path: skills/work-zone/work-zone-night-operations-checklist
+    scenario_tags: [work-zone, night-operations]
+  - name: work-zone-performance-review
+    category: work-zone
+    status: planned
+    path: skills/work-zone/work-zone-performance-review
+    scenario_tags: [work-zone, performance]
+  - name: weather-impact-assessment
+    category: weather
+    status: complete
+    path: skills/weather/weather-impact-assessment
+    scenario_tags: [weather-impact, operations]
+  - name: snow-and-ice-ops-summary
+    category: weather
+    status: planned
+    path: skills/weather/snow-and-ice-ops-summary
+    scenario_tags: [snow-ice, operations]
+  - name: low-visibility-advisory
+    category: weather
+    status: planned
+    path: skills/weather/low-visibility-advisory
+    scenario_tags: [low-visibility, advisory]
+  - name: flooding-road-closure-brief
+    category: weather
+    status: planned
+    path: skills/weather/flooding-road-closure-brief
+    scenario_tags: [flooding, closure]
+  - name: hurricane-evacuation-traffic-note
+    category: weather
+    status: planned
+    path: skills/weather/hurricane-evacuation-traffic-note
+    scenario_tags: [hurricane, evacuation]
+  - name: high-wind-vehicle-advisory
+    category: weather
+    status: planned
+    path: skills/weather/high-wind-vehicle-advisory
+    scenario_tags: [high-wind, advisory]
+  - name: weather-shift-prep-checklist
+    category: weather
+    status: planned
+    path: skills/weather/weather-shift-prep-checklist
+    scenario_tags: [weather, shift-prep]
+  - name: tunnel-incident-escalation
+    category: tunnel
+    status: complete
+    path: skills/tunnel/tunnel-incident-escalation
+    scenario_tags: [tunnel, incident, escalation]
+  - name: tunnel-smoke-fire-initial-brief
+    category: tunnel
+    status: planned
+    path: skills/tunnel/tunnel-smoke-fire-initial-brief
+    scenario_tags: [tunnel, smoke-fire]
+  - name: tunnel-ventilation-status-note
+    category: tunnel
+    status: planned
+    path: skills/tunnel/tunnel-ventilation-status-note
+    scenario_tags: [tunnel, ventilation]
+  - name: tunnel-lane-closure-plan
+    category: tunnel
+    status: planned
+    path: skills/tunnel/tunnel-lane-closure-plan
+    scenario_tags: [tunnel, lane-closure]
+  - name: tunnel-evacuation-support-note
+    category: tunnel
+    status: planned
+    path: skills/tunnel/tunnel-evacuation-support-note
+    scenario_tags: [tunnel, evacuation]
+  - name: tunnel-reopen-check
+    category: tunnel
+    status: planned
+    path: skills/tunnel/tunnel-reopen-check
+    scenario_tags: [tunnel, reopen]
+  - name: tunnel-post-incident-summary
+    category: tunnel
+    status: planned
+    path: skills/tunnel/tunnel-post-incident-summary
+    scenario_tags: [tunnel, report]
+  - name: incident-timeline-builder
+    category: common
+    status: complete
+    path: skills/common/incident-timeline-builder
+    scenario_tags: [incident, timeline]
+  - name: geo-location-normalizer
+    category: common
+    status: planned
+    path: skills/common/geo-location-normalizer
+    scenario_tags: [location, normalization]
+  - name: cross-agency-notification-drafter
+    category: common
+    status: planned
+    path: skills/common/cross-agency-notification-drafter
+    scenario_tags: [notification, cross-agency]
+  - name: structured-ops-report
+    category: common
+    status: planned
+    path: skills/common/structured-ops-report
+    scenario_tags: [reporting, structured-output]
+  - name: shift-note-summarizer
+    category: common
+    status: planned
+    path: skills/common/shift-note-summarizer
+    scenario_tags: [shift-handoff, summary]
+  - name: action-item-extractor
+    category: common
+    status: planned
+    path: skills/common/action-item-extractor
+    scenario_tags: [action-items]
+  - name: human-review-gate
+    category: common
+    status: planned
+    path: skills/common/human-review-gate
+    scenario_tags: [human-review]
+  - name: source-citation-wrapper
+    category: common
+    status: planned
+    path: skills/common/source-citation-wrapper
+    scenario_tags: [source-citation]

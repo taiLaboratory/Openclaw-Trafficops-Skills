@@ -1,0 +1,11 @@
+id,skill,category,prompt,expected_route
+trav-001,vms-message-drafter,traveler-info-control,"Draft a VMS message for I-70 EB two right lanes blocked after Exit 52.",vms-message-drafter
+trav-002,traveler-advisory-shortform,traveler-info-control,"Write a short traveler advisory for a crash causing 20 minute delay.",traveler-advisory-shortform
+trav-003,traveler-advisory-longform,traveler-info-control,"Write a longer traveler advisory for a weekend bridge closure with detour.",traveler-advisory-longform
+trav-004,lane-control-status-summary,traveler-info-control,"Summarize lane control status: gantry 12 lane 1 red X, lanes 2-4 green arrows.",lane-control-status-summary
+trav-005,shoulder-use-advisory,traveler-info-control,"Draft a shoulder-use advisory for approved bus-on-shoulder operation during peak congestion.",shoulder-use-advisory
+trav-006,ramp-closure-notice-drafter,traveler-info-control,"Draft a ramp closure notice for Exit 8 ramp closed tonight 10 PM to 5 AM.",ramp-closure-notice-drafter
+trav-007,signal-retiming-request-brief,traveler-info-control,"Prepare a signal retiming request brief for detoured freeway traffic on Main Street.",signal-retiming-request-brief
+trav-008,control-room-operator-log-format,traveler-info-control,"Format these operator notes into a control room log entry.",control-room-operator-log-format
+trav-009,vms-message-drafter,traveler-info-control,"Create sign wording for fog advisory on mountain pass.",vms-message-drafter
+trav-010,lane-control-status-summary,traveler-info-control,"Check if the reported lane-control states are conflicting across two gantries.",lane-control-status-summary

@@ -1,0 +1,11 @@
+id,skill,category,prompt,expected_route
+weather-001,weather-impact-assessment,weather,"Assess operations impact of dense fog forecast on I-81 from 4 AM to 8 AM.",weather-impact-assessment
+weather-002,snow-and-ice-ops-summary,weather,"Summarize snow and ice operations for bridges freezing before mainline.",snow-and-ice-ops-summary
+weather-003,low-visibility-advisory,weather,"Draft a low visibility advisory for fog reducing visibility below 500 feet.",low-visibility-advisory
+weather-004,flooding-road-closure-brief,weather,"Create a flooding road closure brief for water over the roadway at MP 12.",flooding-road-closure-brief
+weather-005,hurricane-evacuation-traffic-note,weather,"Prepare a hurricane evacuation traffic note for contraflow monitoring.",hurricane-evacuation-traffic-note
+weather-006,high-wind-vehicle-advisory,weather,"Draft a high-wind vehicle advisory for empty trailers on a bridge.",high-wind-vehicle-advisory
+weather-007,weather-shift-prep-checklist,weather,"Create a weather shift prep checklist for overnight freezing rain.",weather-shift-prep-checklist
+weather-008,weather-impact-assessment,weather,"Assess expected traffic impacts of heavy rain during peak commute.",weather-impact-assessment
+weather-009,low-visibility-advisory,weather,"Write a concise advisory for blowing dust and reduced visibility.",low-visibility-advisory
+weather-010,flooding-road-closure-brief,weather,"Prepare a closure brief for underpass flooding with police on scene.",flooding-road-closure-brief

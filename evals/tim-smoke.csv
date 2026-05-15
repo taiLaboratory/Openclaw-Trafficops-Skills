@@ -1,0 +1,11 @@
+id,skill,category,prompt,expected_route
+tim-001,incident-triage-summary,tim,"Summarize this incident note for triage: crash I-95 NB at Exit 23, two left lanes blocked, fire en route, queue 3 miles.",incident-triage-summary
+tim-002,incident-severity-classifier,tim,"Classify severity: disabled car on right shoulder, no lanes blocked, service patrol dispatched.",incident-severity-classifier
+tim-003,lane-blockage-assessment,tim,"Assess lane blockage: SR-14 WB near MP 7, center and right lanes blocked, left lane open, right shoulder blocked.",lane-blockage-assessment
+tim-004,initial-response-checklist,tim,"Create an initial response checklist for overturned truck on I-10 EB, unknown injuries, possible fuel spill.",initial-response-checklist
+tim-005,quick-clearance-checklist,tim,"Draft a quick-clearance checklist for a two-vehicle crash blocking the right lane.",quick-clearance-checklist
+tim-006,responder-safety-brief,tim,"Prepare a responder safety brief for responders working around a queue after a night crash.",responder-safety-brief
+tim-007,resource-escalation-check,tim,"Check whether this incident needs escalation: full closure, heavy tow requested, hazmat unknown.",resource-escalation-check
+tim-008,detour-feasibility-note,tim,"Write a detour feasibility note for a freeway closure near Exit 14 with parallel arterial option.",detour-feasibility-note
+tim-009,roadway-reopen-check,tim,"Create a roadway reopen check after crash clearance and debris removal.",roadway-reopen-check
+tim-010,incident-shift-handoff,tim,"Create a shift handoff for an active crash with one lane still blocked and tow ETA 20 minutes.",incident-shift-handoff

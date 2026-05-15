@@ -1,0 +1,11 @@
+id,skill,category,prompt,expected_route
+common-001,incident-timeline-builder,common,"Build a timeline from these unordered incident notes: 08:31 CCTV confirmed, 08:27 CAD entered, 08:45 fire arrived.",incident-timeline-builder
+common-002,geo-location-normalizer,common,"Normalize this location: I five north at exit twenty three, right before the river bridge.",geo-location-normalizer
+common-003,cross-agency-notification-drafter,common,"Draft a cross-agency notification for DOT, fire, and law about a full closure.",cross-agency-notification-drafter
+common-004,structured-ops-report,common,"Convert these notes into a structured operations report.",structured-ops-report
+common-005,shift-note-summarizer,common,"Summarize these shift notes for the next operator.",shift-note-summarizer
+common-006,action-item-extractor,common,"Extract action items from this coordination call transcript.",action-item-extractor
+common-007,human-review-gate,common,"Check whether this draft VMS message needs human review before publishing.",human-review-gate
+common-008,source-citation-wrapper,common,"Wrap this operations summary with source citations from provided logs.",source-citation-wrapper
+common-009,incident-timeline-builder,common,"Create a timeline and flag missing reopening time.",incident-timeline-builder
+common-010,action-item-extractor,common,"List follow-up items from this incident handoff note.",action-item-extractor
